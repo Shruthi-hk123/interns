@@ -1,0 +1,73 @@
+
+
+ 1. User Authentication & Roles
+
+* Login system for users.
+* Different roles like **Admin** and **Employee**.
+* Admin has full access; employees have limited access.
+
+ 2. Employee Management
+
+* Add, update, and delete employee details.
+* Store employee information like name, ID, department, contact details.
+
+ 3. Asset Management
+
+* Add new assets (laptop, mobile, ID card, tools, etc.).
+* Store asset details such as asset ID, type, brand, condition, and purchase date.
+* Update asset status (available, assigned, damaged, retired).
+
+ 4. Asset Assignment
+
+* Assign assets to employees.
+* Record which asset is with which employee.
+* Store assignment date and expected return date.
+
+ 5. Asset Return & Reassignment
+
+* Mark assets as returned.
+* Reassign returned assets to another employee.
+* Update asset condition after return.
+
+ 6. Asset Tracking Dashboard
+
+* View all assets in one place.
+* Clearly see:
+
+  * Assets currently assigned
+  * Assets available
+  * Assets under maintenance
+
+ 7. Search & Filter
+
+* Search assets by asset ID, type, or employee name.
+* Filter assets by status (assigned, available, damaged).
+
+ 8. Asset History / Logs
+
+* Maintain history of asset assignments.
+* Track which employee used the asset previously.
+* Useful for audits and accountability.
+
+ 9. Notifications (Optional / Future Scope)
+
+* Notify admin when assets are due for return.
+* Alert when assets are damaged or missing.
+
+ 10. Reports Generation
+
+* Generate reports like:
+
+  * Asset allocation report
+  * Employee-wise asset report
+  * Damaged or missing assets report
+
+ 11. Data Security
+
+* Secure access with authentication.
+* Only authorized users can modify asset data.
+
+12. Simple & User-Friendly Interface
+
+* Easy-to-use UI.
+* Clear forms and tables for assets and employees.
